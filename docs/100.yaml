@@ -364,6 +364,8 @@
   authors: Aaron Anderson and Jalex Stark and Kyle Miller
 84:
   title  : Morley’s Theorem
+  decl   : Morley.morley_theorem
+  authors: Daniele Cappello
 85:
   title  : Divisibility by 3 Rule
   authors: Kim Morrison
